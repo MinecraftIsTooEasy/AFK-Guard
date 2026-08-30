@@ -1,0 +1,8 @@
+config.menu.name.afk_guard=AFK Guard
+config.menu.comment.afk_guard=配置挂机饥饿保护。
+
+config.name.afk_guard.protection_delay_seconds=保护启用延迟
+config.comment.afk_guard.protection_delay_seconds=玩家无操作多少秒后启用饥饿保护。\n设为 0 表示立即允许保护。
+
+config.name.afk_guard.minimum_starvation_health=最低饥饿保护血量
+config.comment.afk_guard.minimum_starvation_health=饥饿伤害不会让挂机玩家低于这个生命值。\n3.0 等于 1.5 颗心。

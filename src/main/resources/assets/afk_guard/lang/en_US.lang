@@ -1,0 +1,8 @@
+config.menu.name.afk_guard=AFK Guard
+config.menu.comment.afk_guard=Configure AFK starvation protection.
+
+config.name.afk_guard.protection_delay_seconds=Protection delay
+config.comment.afk_guard.protection_delay_seconds=Seconds of no player activity before starvation protection starts.\nSet to 0 to allow protection immediately.
+
+config.name.afk_guard.minimum_starvation_health=Minimum starvation health
+config.comment.afk_guard.minimum_starvation_health=Starvation damage will not reduce an AFK player below this health value.\n3.0 equals 1.5 hearts.
